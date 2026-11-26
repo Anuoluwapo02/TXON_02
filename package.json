@@ -1,0 +1,16 @@
+{
+    "name": "txon_2",
+    "version": "1.0.0",
+    "description": "Student Profile Directory - Week 02 Task 02",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "express": "^5.3.0"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs"
+}

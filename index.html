@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TXON Student Directory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Student Profile Directory</h1>
+            <p>Manage and view registered students easily.</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Add Student Form -->
+        <section class="form-section">
+            <h2>Add New Student</h2>
+
+            <form id="studentForm">
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter student's full name"
+                    required
+                >
+
+                <button type="submit" id="addButton">
+                    Add Student
+                </button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <!-- Student List -->
+        <section class="students-section">
+
+            <div class="section-heading">
+                <h2>Registered Students</h2>
+
+                <span id="studentCount">0 Students</span>
+            </div>
+
+            <div id="studentList">
+                Loading students...
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>TXON_2 | Week 02 - Task 02</p>
+        <p>Student Profile Directory</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
